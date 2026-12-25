@@ -97,6 +97,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/harshyadav003/DSA/tree/master/0015-3sum) |
 | [0039-combination-sum](https://github.com/harshyadav003/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/harshyadav003/DSA/tree/master/0040-combination-sum-ii) |
 | [0045-jump-game-ii](https://github.com/harshyadav003/DSA/tree/master/0045-jump-game-ii) |
@@ -178,6 +179,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/harshyadav003/DSA/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/harshyadav003/DSA/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/harshyadav003/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/harshyadav003/DSA/tree/master/0347-top-k-frequent-elements) |
@@ -283,6 +285,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/harshyadav003/DSA/tree/master/0015-3sum) |
 | [0455-assign-cookies](https://github.com/harshyadav003/DSA/tree/master/0455-assign-cookies) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/harshyadav003/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Quicksort
