@@ -109,6 +109,7 @@
 | [0135-candy](https://github.com/harshyadav003/DSA/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/harshyadav003/DSA/tree/master/0137-single-number-ii) |
 | [0200-number-of-islands](https://github.com/harshyadav003/DSA/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/harshyadav003/DSA/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/harshyadav003/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/harshyadav003/DSA/tree/master/0216-combination-sum-iii) |
 | [0260-single-number-iii](https://github.com/harshyadav003/DSA/tree/master/0260-single-number-iii) |
@@ -151,6 +152,7 @@
 | [0029-divide-two-integers](https://github.com/harshyadav003/DSA/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/harshyadav003/DSA/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/harshyadav003/DSA/tree/master/0070-climbing-stairs) |
+| [0204-count-primes](https://github.com/harshyadav003/DSA/tree/master/0204-count-primes) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harshyadav003/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/harshyadav003/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1922-count-good-numbers](https://github.com/harshyadav003/DSA/tree/master/1922-count-good-numbers) |
@@ -158,6 +160,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/harshyadav003/DSA/tree/master/0204-count-primes) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/harshyadav003/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Counting
 |  |
@@ -359,4 +362,20 @@
 |  |
 | ------- |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/harshyadav003/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/harshyadav003/DSA/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/harshyadav003/DSA/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/harshyadav003/DSA/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/harshyadav003/DSA/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
