@@ -109,6 +109,7 @@
 | [0130-surrounded-regions](https://github.com/harshyadav003/DSA/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/harshyadav003/DSA/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/harshyadav003/DSA/tree/master/0137-single-number-ii) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/harshyadav003/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0200-number-of-islands](https://github.com/harshyadav003/DSA/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/harshyadav003/DSA/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/harshyadav003/DSA/tree/master/0215-kth-largest-element-in-an-array) |
@@ -137,6 +138,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/harshyadav003/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1004-max-consecutive-ones-iii](https://github.com/harshyadav003/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1631-path-with-minimum-effort](https://github.com/harshyadav003/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Prefix Sum
@@ -286,6 +288,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/harshyadav003/DSA/tree/master/0015-3sum) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/harshyadav003/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0455-assign-cookies](https://github.com/harshyadav003/DSA/tree/master/0455-assign-cookies) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/harshyadav003/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Quicksort
