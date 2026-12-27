@@ -106,6 +106,7 @@
 | [0055-jump-game](https://github.com/harshyadav003/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/harshyadav003/DSA/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/harshyadav003/DSA/tree/master/0057-insert-interval) |
+| [0066-plus-one](https://github.com/harshyadav003/DSA/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/harshyadav003/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/harshyadav003/DSA/tree/master/0090-subsets-ii) |
 | [0130-surrounded-regions](https://github.com/harshyadav003/DSA/tree/master/0130-surrounded-regions) |
@@ -156,6 +157,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/harshyadav003/DSA/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/harshyadav003/DSA/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/harshyadav003/DSA/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/harshyadav003/DSA/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/harshyadav003/DSA/tree/master/0204-count-primes) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harshyadav003/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
