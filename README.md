@@ -11,6 +11,7 @@
 | [0022-generate-parentheses](https://github.com/harshyadav003/DSA/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/harshyadav003/DSA/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/harshyadav003/DSA/tree/master/0127-word-ladder) |
+| [0242-valid-anagram](https://github.com/harshyadav003/DSA/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/harshyadav003/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/harshyadav003/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/harshyadav003/DSA/tree/master/0678-valid-parenthesis-string) |
@@ -70,6 +71,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/harshyadav003/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0076-minimum-window-substring](https://github.com/harshyadav003/DSA/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/harshyadav003/DSA/tree/master/0127-word-ladder) |
+| [0242-valid-anagram](https://github.com/harshyadav003/DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/harshyadav003/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/harshyadav003/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/harshyadav003/DSA/tree/master/0424-longest-repeating-character-replacement) |
@@ -184,6 +186,7 @@
 | [0015-3sum](https://github.com/harshyadav003/DSA/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/harshyadav003/DSA/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/harshyadav003/DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0242-valid-anagram](https://github.com/harshyadav003/DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/harshyadav003/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/harshyadav003/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/harshyadav003/DSA/tree/master/0455-assign-cookies) |
